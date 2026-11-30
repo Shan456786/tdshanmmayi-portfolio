@@ -4,19 +4,19 @@
   "profileUrl": "https://leetcode.com/u/ShanmayiShree/",
   "source": "leetcode.com/graphql (public, unofficial)",
   "origin": "sync",
-  "fetchedAt": "2026-11-29T07:46:53.442Z",
+  "fetchedAt": "2026-11-30T08:48:42.772Z",
   "lastAttempt": {
-    "at": "2026-11-29T07:46:53.442Z",
+    "at": "2026-11-30T08:48:42.772Z",
     "ok": true,
     "error": null
   },
-  "solved": 258,
+  "solved": 260,
   "easy": 79,
-  "medium": 137,
-  "hard": 42,
-  "submissions": 319,
-  "activeDays": 134,
-  "maxStreak": 81,
+  "medium": 138,
+  "hard": 43,
+  "submissions": 321,
+  "activeDays": 136,
+  "maxStreak": 83,
   "badges": [
     {
       "name": "100 Days Badge 2026",
@@ -25,6 +25,10 @@
     {
       "name": "50 Days Badge 2026",
       "date": "2026-11-05"
+    },
+    {
+      "name": "Nov LeetCoding Challenge",
+      "date": "2026-11-30"
     },
     {
       "name": "Oct LeetCoding Challenge",
@@ -176,9 +180,20 @@
     1,
     1,
     1,
-    0
+    1,
+    1
   ],
   "recent": [
+    {
+      "title": "Apply Discount Every n Orders",
+      "slug": "apply-discount-every-n-orders",
+      "ts": 1796019066
+    },
+    {
+      "title": "Process Restricted Friend Requests",
+      "slug": "process-restricted-friend-requests",
+      "ts": 1795969876
+    },
     {
       "title": "Maximum Number of Items From Sale II",
       "slug": "maximum-number-of-items-from-sale-ii",
@@ -218,16 +233,6 @@
       "title": "Find Subtree Sizes After Changes",
       "slug": "find-subtree-sizes-after-changes",
       "ts": 1795265077
-    },
-    {
-      "title": "Maximize Consecutive Elements in an Array After Modification",
-      "slug": "maximize-consecutive-elements-in-an-array-after-modification",
-      "ts": 1795167842
-    },
-    {
-      "title": "Minimum Score by Changing Two Elements",
-      "slug": "minimum-score-by-changing-two-elements",
-      "ts": 1795102048
     }
   ]
 }
