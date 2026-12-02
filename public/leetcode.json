@@ -4,19 +4,19 @@
   "profileUrl": "https://leetcode.com/u/ShanmayiShree/",
   "source": "leetcode.com/graphql (public, unofficial)",
   "origin": "sync",
-  "fetchedAt": "2026-12-01T16:22:32.316Z",
+  "fetchedAt": "2026-12-02T21:49:36.477Z",
   "lastAttempt": {
-    "at": "2026-12-01T16:22:32.316Z",
+    "at": "2026-12-02T21:49:36.477Z",
     "ok": true,
     "error": null
   },
-  "solved": 261,
+  "solved": 262,
   "easy": 79,
-  "medium": 139,
+  "medium": 140,
   "hard": 43,
-  "submissions": 322,
-  "activeDays": 137,
-  "maxStreak": 84,
+  "submissions": 323,
+  "activeDays": 138,
+  "maxStreak": 85,
   "badges": [
     {
       "name": "100 Days Badge 2026",
@@ -182,9 +182,15 @@
     1,
     1,
     1,
+    1,
     1
   ],
   "recent": [
+    {
+      "title": "Smallest String With Swaps",
+      "slug": "smallest-string-with-swaps",
+      "ts": 1796191552
+    },
     {
       "title": "Ugly Number III",
       "slug": "ugly-number-iii",
@@ -229,11 +235,6 @@
       "title": "Product of the Last K Numbers",
       "slug": "product-of-the-last-k-numbers",
       "ts": 1795414908
-    },
-    {
-      "title": "Check if All A's Appears Before All B's",
-      "slug": "check-if-all-as-appears-before-all-bs",
-      "ts": 1795327945
     }
   ]
 }
