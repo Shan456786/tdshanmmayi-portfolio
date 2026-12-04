@@ -4,19 +4,19 @@
   "profileUrl": "https://leetcode.com/u/ShanmayiShree/",
   "source": "leetcode.com/graphql (public, unofficial)",
   "origin": "sync",
-  "fetchedAt": "2026-12-02T21:49:36.477Z",
+  "fetchedAt": "2026-12-04T01:18:15.002Z",
   "lastAttempt": {
-    "at": "2026-12-02T21:49:36.477Z",
+    "at": "2026-12-04T01:18:15.002Z",
     "ok": true,
     "error": null
   },
-  "solved": 262,
+  "solved": 263,
   "easy": 79,
   "medium": 140,
-  "hard": 43,
-  "submissions": 323,
-  "activeDays": 138,
-  "maxStreak": 85,
+  "hard": 44,
+  "submissions": 324,
+  "activeDays": 139,
+  "maxStreak": 86,
   "badges": [
     {
       "name": "100 Days Badge 2026",
@@ -183,9 +183,16 @@
     1,
     1,
     1,
-    1
+    1,
+    1,
+    0
   ],
   "recent": [
+    {
+      "title": "Sort Items by Groups Respecting Dependencies",
+      "slug": "sort-items-by-groups-respecting-dependencies",
+      "ts": 1796278548
+    },
     {
       "title": "Smallest String With Swaps",
       "slug": "smallest-string-with-swaps",
@@ -230,11 +237,6 @@
       "title": "Maximum Subarray With Equal Products",
       "slug": "maximum-subarray-with-equal-products",
       "ts": 1795500279
-    },
-    {
-      "title": "Product of the Last K Numbers",
-      "slug": "product-of-the-last-k-numbers",
-      "ts": 1795414908
     }
   ]
 }
