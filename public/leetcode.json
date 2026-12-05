@@ -4,19 +4,19 @@
   "profileUrl": "https://leetcode.com/u/ShanmayiShree/",
   "source": "leetcode.com/graphql (public, unofficial)",
   "origin": "sync",
-  "fetchedAt": "2026-12-04T01:18:15.002Z",
+  "fetchedAt": "2026-12-05T08:10:42.672Z",
   "lastAttempt": {
-    "at": "2026-12-04T01:18:15.002Z",
+    "at": "2026-12-05T08:10:42.672Z",
     "ok": true,
     "error": null
   },
-  "solved": 263,
-  "easy": 79,
-  "medium": 140,
+  "solved": 265,
+  "easy": 80,
+  "medium": 141,
   "hard": 44,
-  "submissions": 324,
-  "activeDays": 139,
-  "maxStreak": 86,
+  "submissions": 326,
+  "activeDays": 141,
+  "maxStreak": 88,
   "badges": [
     {
       "name": "100 Days Badge 2026",
@@ -185,9 +185,20 @@
     1,
     1,
     1,
-    0
+    1,
+    1
   ],
   "recent": [
+    {
+      "title": "Resulting String After Adjacent Removals",
+      "slug": "resulting-string-after-adjacent-removals",
+      "ts": 1796447452
+    },
+    {
+      "title": "First Matching Character From Both Ends",
+      "slug": "first-matching-character-from-both-ends",
+      "ts": 1796364475
+    },
     {
       "title": "Sort Items by Groups Respecting Dependencies",
       "slug": "sort-items-by-groups-respecting-dependencies",
@@ -227,16 +238,6 @@
       "title": "Stone Removal Game",
       "slug": "stone-removal-game",
       "ts": 1795673102
-    },
-    {
-      "title": "Smallest Unique Subarray",
-      "slug": "smallest-unique-subarray",
-      "ts": 1795582316
-    },
-    {
-      "title": "Maximum Subarray With Equal Products",
-      "slug": "maximum-subarray-with-equal-products",
-      "ts": 1795500279
     }
   ]
 }
