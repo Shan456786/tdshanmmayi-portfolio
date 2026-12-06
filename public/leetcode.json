@@ -4,19 +4,19 @@
   "profileUrl": "https://leetcode.com/u/ShanmayiShree/",
   "source": "leetcode.com/graphql (public, unofficial)",
   "origin": "sync",
-  "fetchedAt": "2026-12-05T08:10:42.672Z",
+  "fetchedAt": "2026-12-06T07:55:38.980Z",
   "lastAttempt": {
-    "at": "2026-12-05T08:10:42.672Z",
+    "at": "2026-12-06T07:55:38.980Z",
     "ok": true,
     "error": null
   },
-  "solved": 265,
+  "solved": 266,
   "easy": 80,
   "medium": 141,
-  "hard": 44,
-  "submissions": 326,
-  "activeDays": 141,
-  "maxStreak": 88,
+  "hard": 45,
+  "submissions": 327,
+  "activeDays": 142,
+  "maxStreak": 89,
   "badges": [
     {
       "name": "100 Days Badge 2026",
@@ -186,9 +186,15 @@
     1,
     1,
     1,
+    1,
     1
   ],
   "recent": [
+    {
+      "title": "Valid Arrangement of Pairs",
+      "slug": "valid-arrangement-of-pairs",
+      "ts": 1796538020
+    },
     {
       "title": "Resulting String After Adjacent Removals",
       "slug": "resulting-string-after-adjacent-removals",
@@ -233,11 +239,6 @@
       "title": "Maximum Number of Items From Sale I",
       "slug": "maximum-number-of-items-from-sale-i",
       "ts": 1795790816
-    },
-    {
-      "title": "Stone Removal Game",
-      "slug": "stone-removal-game",
-      "ts": 1795673102
     }
   ]
 }
