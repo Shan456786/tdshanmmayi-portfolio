@@ -4,19 +4,19 @@
   "profileUrl": "https://leetcode.com/u/ShanmayiShree/",
   "source": "leetcode.com/graphql (public, unofficial)",
   "origin": "sync",
-  "fetchedAt": "2026-12-07T08:43:05.243Z",
+  "fetchedAt": "2026-12-08T11:05:26.915Z",
   "lastAttempt": {
-    "at": "2026-12-07T08:43:05.243Z",
+    "at": "2026-12-08T11:05:26.915Z",
     "ok": true,
     "error": null
   },
-  "solved": 266,
+  "solved": 268,
   "easy": 80,
-  "medium": 141,
+  "medium": 143,
   "hard": 45,
-  "submissions": 327,
-  "activeDays": 142,
-  "maxStreak": 89,
+  "submissions": 329,
+  "activeDays": 144,
+  "maxStreak": 91,
   "badges": [
     {
       "name": "100 Days Badge 2026",
@@ -188,9 +188,20 @@
     1,
     1,
     1,
-    0
+    1,
+    1
   ],
   "recent": [
+    {
+      "title": "Minimum Average Difference",
+      "slug": "minimum-average-difference",
+      "ts": 1796720989
+    },
+    {
+      "title": "Minimum Number of Food Buckets to Feed the Hamsters",
+      "slug": "minimum-number-of-food-buckets-to-feed-the-hamsters",
+      "ts": 1796664993
+    },
     {
       "title": "Valid Arrangement of Pairs",
       "slug": "valid-arrangement-of-pairs",
@@ -230,16 +241,6 @@
       "title": "Process Restricted Friend Requests",
       "slug": "process-restricted-friend-requests",
       "ts": 1795969876
-    },
-    {
-      "title": "Maximum Number of Items From Sale II",
-      "slug": "maximum-number-of-items-from-sale-ii",
-      "ts": 1795847057
-    },
-    {
-      "title": "Maximum Number of Items From Sale I",
-      "slug": "maximum-number-of-items-from-sale-i",
-      "ts": 1795790816
     }
   ]
 }
