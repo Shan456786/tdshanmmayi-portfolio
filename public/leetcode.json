@@ -4,19 +4,19 @@
   "profileUrl": "https://leetcode.com/u/ShanmayiShree/",
   "source": "leetcode.com/graphql (public, unofficial)",
   "origin": "sync",
-  "fetchedAt": "2026-12-09T11:48:24.345Z",
+  "fetchedAt": "2026-12-10T14:41:24.181Z",
   "lastAttempt": {
-    "at": "2026-12-09T11:48:24.345Z",
+    "at": "2026-12-10T14:41:24.181Z",
     "ok": true,
     "error": null
   },
-  "solved": 268,
+  "solved": 270,
   "easy": 80,
-  "medium": 143,
-  "hard": 45,
-  "submissions": 329,
-  "activeDays": 144,
-  "maxStreak": 91,
+  "medium": 144,
+  "hard": 46,
+  "submissions": 332,
+  "activeDays": 146,
+  "maxStreak": 93,
   "badges": [
     {
       "name": "100 Days Badge 2026",
@@ -190,9 +190,20 @@
     1,
     1,
     1,
-    0
+    1,
+    2
   ],
   "recent": [
+    {
+      "title": "Replace Elements in an Array",
+      "slug": "replace-elements-in-an-array",
+      "ts": 1796883600
+    },
+    {
+      "title": "Match Substring After Replacement",
+      "slug": "match-substring-after-replacement",
+      "ts": 1796836264
+    },
     {
       "title": "Minimum Average Difference",
       "slug": "minimum-average-difference",
@@ -232,16 +243,6 @@
       "title": "Ugly Number III",
       "slug": "ugly-number-iii",
       "ts": 1796096613
-    },
-    {
-      "title": "Apply Discount Every n Orders",
-      "slug": "apply-discount-every-n-orders",
-      "ts": 1796019066
-    },
-    {
-      "title": "Process Restricted Friend Requests",
-      "slug": "process-restricted-friend-requests",
-      "ts": 1795969876
     }
   ]
 }
