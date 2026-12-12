@@ -4,19 +4,19 @@
   "profileUrl": "https://leetcode.com/u/ShanmayiShree/",
   "source": "leetcode.com/graphql (public, unofficial)",
   "origin": "sync",
-  "fetchedAt": "2026-12-11T15:31:01.551Z",
+  "fetchedAt": "2026-12-12T14:57:51.153Z",
   "lastAttempt": {
-    "at": "2026-12-11T15:31:01.551Z",
+    "at": "2026-12-12T14:57:51.153Z",
     "ok": true,
     "error": null
   },
-  "solved": 270,
+  "solved": 271,
   "easy": 80,
-  "medium": 144,
+  "medium": 145,
   "hard": 46,
-  "submissions": 332,
-  "activeDays": 146,
-  "maxStreak": 93,
+  "submissions": 333,
+  "activeDays": 147,
+  "maxStreak": 94,
   "badges": [
     {
       "name": "100 Days Badge 2026",
@@ -192,9 +192,15 @@
     1,
     1,
     2,
+    1,
     0
   ],
   "recent": [
+    {
+      "title": "Subsequence After One Replacement",
+      "slug": "subsequence-after-one-replacement",
+      "ts": 1797008040
+    },
     {
       "title": "Replace Elements in an Array",
       "slug": "replace-elements-in-an-array",
@@ -239,11 +245,6 @@
       "title": "Smallest String With Swaps",
       "slug": "smallest-string-with-swaps",
       "ts": 1796191552
-    },
-    {
-      "title": "Ugly Number III",
-      "slug": "ugly-number-iii",
-      "ts": 1796096613
     }
   ]
 }
