@@ -4,19 +4,19 @@
   "profileUrl": "https://leetcode.com/u/ShanmayiShree/",
   "source": "leetcode.com/graphql (public, unofficial)",
   "origin": "sync",
-  "fetchedAt": "2026-12-12T14:57:51.153Z",
+  "fetchedAt": "2026-12-13T13:42:09.961Z",
   "lastAttempt": {
-    "at": "2026-12-12T14:57:51.153Z",
+    "at": "2026-12-13T13:42:09.961Z",
     "ok": true,
     "error": null
   },
-  "solved": 271,
-  "easy": 80,
-  "medium": 145,
+  "solved": 273,
+  "easy": 81,
+  "medium": 146,
   "hard": 46,
-  "submissions": 333,
-  "activeDays": 147,
-  "maxStreak": 94,
+  "submissions": 335,
+  "activeDays": 149,
+  "maxStreak": 96,
   "badges": [
     {
       "name": "100 Days Badge 2026",
@@ -193,9 +193,20 @@
     1,
     2,
     1,
-    0
+    1,
+    1
   ],
   "recent": [
+    {
+      "title": "Replace All Digits with Characters",
+      "slug": "replace-all-digits-with-characters",
+      "ts": 1797140700
+    },
+    {
+      "title": "Maximum Product of Three Elements After One Replacement",
+      "slug": "maximum-product-of-three-elements-after-one-replacement",
+      "ts": 1797093560
+    },
     {
       "title": "Subsequence After One Replacement",
       "slug": "subsequence-after-one-replacement",
@@ -235,16 +246,6 @@
       "title": "First Matching Character From Both Ends",
       "slug": "first-matching-character-from-both-ends",
       "ts": 1796364475
-    },
-    {
-      "title": "Sort Items by Groups Respecting Dependencies",
-      "slug": "sort-items-by-groups-respecting-dependencies",
-      "ts": 1796278548
-    },
-    {
-      "title": "Smallest String With Swaps",
-      "slug": "smallest-string-with-swaps",
-      "ts": 1796191552
     }
   ]
 }
