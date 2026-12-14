@@ -4,19 +4,19 @@
   "profileUrl": "https://leetcode.com/u/ShanmayiShree/",
   "source": "leetcode.com/graphql (public, unofficial)",
   "origin": "sync",
-  "fetchedAt": "2026-12-13T13:42:09.961Z",
+  "fetchedAt": "2026-12-14T14:39:19.971Z",
   "lastAttempt": {
-    "at": "2026-12-13T13:42:09.961Z",
+    "at": "2026-12-14T14:39:19.971Z",
     "ok": true,
     "error": null
   },
-  "solved": 273,
+  "solved": 274,
   "easy": 81,
   "medium": 146,
-  "hard": 46,
-  "submissions": 335,
-  "activeDays": 149,
-  "maxStreak": 96,
+  "hard": 47,
+  "submissions": 336,
+  "activeDays": 150,
+  "maxStreak": 97,
   "badges": [
     {
       "name": "100 Days Badge 2026",
@@ -194,9 +194,15 @@
     2,
     1,
     1,
+    1,
     1
   ],
   "recent": [
+    {
+      "title": "Count Fertile Pyramids in a Land",
+      "slug": "count-fertile-pyramids-in-a-land",
+      "ts": 1797229639
+    },
     {
       "title": "Replace All Digits with Characters",
       "slug": "replace-all-digits-with-characters",
@@ -241,11 +247,6 @@
       "title": "Resulting String After Adjacent Removals",
       "slug": "resulting-string-after-adjacent-removals",
       "ts": 1796447452
-    },
-    {
-      "title": "First Matching Character From Both Ends",
-      "slug": "first-matching-character-from-both-ends",
-      "ts": 1796364475
     }
   ]
 }
