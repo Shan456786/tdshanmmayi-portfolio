@@ -4,19 +4,19 @@
   "profileUrl": "https://leetcode.com/u/ShanmayiShree/",
   "source": "leetcode.com/graphql (public, unofficial)",
   "origin": "sync",
-  "fetchedAt": "2026-12-14T14:39:19.971Z",
+  "fetchedAt": "2026-12-15T19:43:07.930Z",
   "lastAttempt": {
-    "at": "2026-12-14T14:39:19.971Z",
+    "at": "2026-12-15T19:43:07.930Z",
     "ok": true,
     "error": null
   },
-  "solved": 274,
+  "solved": 275,
   "easy": 81,
-  "medium": 146,
+  "medium": 147,
   "hard": 47,
-  "submissions": 336,
-  "activeDays": 150,
-  "maxStreak": 97,
+  "submissions": 337,
+  "activeDays": 151,
+  "maxStreak": 98,
   "badges": [
     {
       "name": "100 Days Badge 2026",
@@ -195,9 +195,15 @@
     1,
     1,
     1,
+    1,
     1
   ],
   "recent": [
+    {
+      "title": "Find All Groups of Farmland",
+      "slug": "find-all-groups-of-farmland",
+      "ts": 1797348072
+    },
     {
       "title": "Count Fertile Pyramids in a Land",
       "slug": "count-fertile-pyramids-in-a-land",
@@ -242,11 +248,6 @@
       "title": "Valid Arrangement of Pairs",
       "slug": "valid-arrangement-of-pairs",
       "ts": 1796538020
-    },
-    {
-      "title": "Resulting String After Adjacent Removals",
-      "slug": "resulting-string-after-adjacent-removals",
-      "ts": 1796447452
     }
   ]
 }
