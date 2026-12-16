@@ -4,19 +4,19 @@
   "profileUrl": "https://leetcode.com/u/ShanmayiShree/",
   "source": "leetcode.com/graphql (public, unofficial)",
   "origin": "sync",
-  "fetchedAt": "2026-12-15T19:43:07.930Z",
+  "fetchedAt": "2026-12-16T11:50:33.530Z",
   "lastAttempt": {
-    "at": "2026-12-15T19:43:07.930Z",
+    "at": "2026-12-16T11:50:33.530Z",
     "ok": true,
     "error": null
   },
-  "solved": 275,
+  "solved": 276,
   "easy": 81,
-  "medium": 147,
+  "medium": 148,
   "hard": 47,
-  "submissions": 337,
-  "activeDays": 151,
-  "maxStreak": 98,
+  "submissions": 338,
+  "activeDays": 152,
+  "maxStreak": 99,
   "badges": [
     {
       "name": "100 Days Badge 2026",
@@ -196,9 +196,15 @@
     1,
     1,
     1,
+    1,
     1
   ],
   "recent": [
+    {
+      "title": "Longest Non-Decreasing Subarray After Replacing at Most One Element",
+      "slug": "longest-non-decreasing-subarray-after-replacing-at-most-one-element",
+      "ts": 1797403069
+    },
     {
       "title": "Find All Groups of Farmland",
       "slug": "find-all-groups-of-farmland",
@@ -243,11 +249,6 @@
       "title": "Minimum Number of Food Buckets to Feed the Hamsters",
       "slug": "minimum-number-of-food-buckets-to-feed-the-hamsters",
       "ts": 1796664993
-    },
-    {
-      "title": "Valid Arrangement of Pairs",
-      "slug": "valid-arrangement-of-pairs",
-      "ts": 1796538020
     }
   ]
 }
