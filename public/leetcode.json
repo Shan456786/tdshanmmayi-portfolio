@@ -4,19 +4,19 @@
   "profileUrl": "https://leetcode.com/u/ShanmayiShree/",
   "source": "leetcode.com/graphql (public, unofficial)",
   "origin": "sync",
-  "fetchedAt": "2026-12-17T06:18:16.018Z",
+  "fetchedAt": "2026-12-18T05:42:12.807Z",
   "lastAttempt": {
-    "at": "2026-12-17T06:18:16.018Z",
+    "at": "2026-12-18T05:42:12.807Z",
     "ok": true,
     "error": null
   },
-  "solved": 276,
+  "solved": 278,
   "easy": 81,
-  "medium": 148,
-  "hard": 47,
-  "submissions": 338,
-  "activeDays": 152,
-  "maxStreak": 99,
+  "medium": 149,
+  "hard": 48,
+  "submissions": 340,
+  "activeDays": 154,
+  "maxStreak": 101,
   "badges": [
     {
       "name": "100 Days Badge 2026",
@@ -198,9 +198,20 @@
     1,
     1,
     1,
-    0
+    1,
+    1
   ],
   "recent": [
+    {
+      "title": "Minimum Cost to Divide Array Into Subarrays",
+      "slug": "minimum-cost-to-divide-array-into-subarrays",
+      "ts": 1797565294
+    },
+    {
+      "title": "Longest Arithmetic Sequence After Changing At Most One Element",
+      "slug": "longest-arithmetic-sequence-after-changing-at-most-one-element",
+      "ts": 1797509793
+    },
     {
       "title": "Longest Non-Decreasing Subarray After Replacing at Most One Element",
       "slug": "longest-non-decreasing-subarray-after-replacing-at-most-one-element",
@@ -240,16 +251,6 @@
       "title": "Match Substring After Replacement",
       "slug": "match-substring-after-replacement",
       "ts": 1796836264
-    },
-    {
-      "title": "Minimum Average Difference",
-      "slug": "minimum-average-difference",
-      "ts": 1796720989
-    },
-    {
-      "title": "Minimum Number of Food Buckets to Feed the Hamsters",
-      "slug": "minimum-number-of-food-buckets-to-feed-the-hamsters",
-      "ts": 1796664993
     }
   ]
 }
