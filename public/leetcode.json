@@ -4,9 +4,9 @@
   "profileUrl": "https://leetcode.com/u/ShanmayiShree/",
   "source": "leetcode.com/graphql (public, unofficial)",
   "origin": "sync",
-  "fetchedAt": "2026-12-18T05:42:12.807Z",
+  "fetchedAt": "2026-12-19T05:31:38.799Z",
   "lastAttempt": {
-    "at": "2026-12-18T05:42:12.807Z",
+    "at": "2026-12-19T05:31:38.799Z",
     "ok": true,
     "error": null
   },
@@ -199,7 +199,8 @@
     1,
     1,
     1,
-    1
+    1,
+    0
   ],
   "recent": [
     {
