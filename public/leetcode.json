@@ -4,19 +4,19 @@
   "profileUrl": "https://leetcode.com/u/ShanmayiShree/",
   "source": "leetcode.com/graphql (public, unofficial)",
   "origin": "sync",
-  "fetchedAt": "2026-12-19T05:31:38.799Z",
+  "fetchedAt": "2026-12-20T05:26:30.144Z",
   "lastAttempt": {
-    "at": "2026-12-19T05:31:38.799Z",
+    "at": "2026-12-20T05:26:30.144Z",
     "ok": true,
     "error": null
   },
-  "solved": 278,
-  "easy": 81,
+  "solved": 279,
+  "easy": 82,
   "medium": 149,
   "hard": 48,
-  "submissions": 340,
-  "activeDays": 154,
-  "maxStreak": 101,
+  "submissions": 341,
+  "activeDays": 155,
+  "maxStreak": 102,
   "badges": [
     {
       "name": "100 Days Badge 2026",
@@ -200,9 +200,15 @@
     1,
     1,
     1,
+    1,
     0
   ],
   "recent": [
+    {
+      "title": "Check If String Is a Prefix of Array",
+      "slug": "check-if-string-is-a-prefix-of-array",
+      "ts": 1797662728
+    },
     {
       "title": "Minimum Cost to Divide Array Into Subarrays",
       "slug": "minimum-cost-to-divide-array-into-subarrays",
@@ -247,11 +253,6 @@
       "title": "Replace Elements in an Array",
       "slug": "replace-elements-in-an-array",
       "ts": 1796883600
-    },
-    {
-      "title": "Match Substring After Replacement",
-      "slug": "match-substring-after-replacement",
-      "ts": 1796836264
     }
   ]
 }
