@@ -4,19 +4,19 @@
   "profileUrl": "https://leetcode.com/u/ShanmayiShree/",
   "source": "leetcode.com/graphql (public, unofficial)",
   "origin": "sync",
-  "fetchedAt": "2026-12-20T05:26:30.144Z",
+  "fetchedAt": "2026-12-21T05:59:22.368Z",
   "lastAttempt": {
-    "at": "2026-12-20T05:26:30.144Z",
+    "at": "2026-12-21T05:59:22.368Z",
     "ok": true,
     "error": null
   },
-  "solved": 279,
+  "solved": 281,
   "easy": 82,
-  "medium": 149,
-  "hard": 48,
-  "submissions": 341,
-  "activeDays": 155,
-  "maxStreak": 102,
+  "medium": 150,
+  "hard": 49,
+  "submissions": 343,
+  "activeDays": 157,
+  "maxStreak": 104,
   "badges": [
     {
       "name": "100 Days Badge 2026",
@@ -201,9 +201,20 @@
     1,
     1,
     1,
-    0
+    1,
+    1
   ],
   "recent": [
+    {
+      "title": "Check if an Original String Exists Given Two Encoded Strings",
+      "slug": "check-if-an-original-string-exists-given-two-encoded-strings",
+      "ts": 1797828503
+    },
+    {
+      "title": "Sum of Subarray Ranges",
+      "slug": "sum-of-subarray-ranges",
+      "ts": 1797747712
+    },
     {
       "title": "Check If String Is a Prefix of Array",
       "slug": "check-if-string-is-a-prefix-of-array",
@@ -243,16 +254,6 @@
       "title": "Maximum Product of Three Elements After One Replacement",
       "slug": "maximum-product-of-three-elements-after-one-replacement",
       "ts": 1797093560
-    },
-    {
-      "title": "Subsequence After One Replacement",
-      "slug": "subsequence-after-one-replacement",
-      "ts": 1797008040
-    },
-    {
-      "title": "Replace Elements in an Array",
-      "slug": "replace-elements-in-an-array",
-      "ts": 1796883600
     }
   ]
 }
