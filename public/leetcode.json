@@ -4,19 +4,19 @@
   "profileUrl": "https://leetcode.com/u/ShanmayiShree/",
   "source": "leetcode.com/graphql (public, unofficial)",
   "origin": "sync",
-  "fetchedAt": "2026-12-22T06:53:39.794Z",
+  "fetchedAt": "2026-12-23T06:21:41.082Z",
   "lastAttempt": {
-    "at": "2026-12-22T06:53:39.794Z",
+    "at": "2026-12-23T06:21:41.082Z",
     "ok": true,
     "error": null
   },
-  "solved": 281,
-  "easy": 82,
+  "solved": 282,
+  "easy": 83,
   "medium": 150,
   "hard": 49,
-  "submissions": 343,
-  "activeDays": 157,
-  "maxStreak": 104,
+  "submissions": 344,
+  "activeDays": 158,
+  "maxStreak": 105,
   "badges": [
     {
       "name": "100 Days Badge 2026",
@@ -203,9 +203,15 @@
     1,
     1,
     1,
+    1,
     0
   ],
   "recent": [
+    {
+      "title": "Minimum Deletions for At Most K Distinct Characters",
+      "slug": "minimum-deletions-for-at-most-k-distinct-characters",
+      "ts": 1797953454
+    },
     {
       "title": "Check if an Original String Exists Given Two Encoded Strings",
       "slug": "check-if-an-original-string-exists-given-two-encoded-strings",
@@ -250,11 +256,6 @@
       "title": "Replace All Digits with Characters",
       "slug": "replace-all-digits-with-characters",
       "ts": 1797140700
-    },
-    {
-      "title": "Maximum Product of Three Elements After One Replacement",
-      "slug": "maximum-product-of-three-elements-after-one-replacement",
-      "ts": 1797093560
     }
   ]
 }
