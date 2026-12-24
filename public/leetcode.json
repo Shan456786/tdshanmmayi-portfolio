@@ -4,19 +4,19 @@
   "profileUrl": "https://leetcode.com/u/ShanmayiShree/",
   "source": "leetcode.com/graphql (public, unofficial)",
   "origin": "sync",
-  "fetchedAt": "2026-12-23T06:21:41.082Z",
+  "fetchedAt": "2026-12-24T06:30:55.240Z",
   "lastAttempt": {
-    "at": "2026-12-23T06:21:41.082Z",
+    "at": "2026-12-24T06:30:55.240Z",
     "ok": true,
     "error": null
   },
-  "solved": 282,
+  "solved": 283,
   "easy": 83,
   "medium": 150,
-  "hard": 49,
-  "submissions": 344,
-  "activeDays": 158,
-  "maxStreak": 105,
+  "hard": 50,
+  "submissions": 345,
+  "activeDays": 159,
+  "maxStreak": 106,
   "badges": [
     {
       "name": "100 Days Badge 2026",
@@ -204,9 +204,15 @@
     1,
     1,
     1,
+    1,
     0
   ],
   "recent": [
+    {
+      "title": "Total Appeal of A String",
+      "slug": "total-appeal-of-a-string",
+      "ts": 1798044529
+    },
     {
       "title": "Minimum Deletions for At Most K Distinct Characters",
       "slug": "minimum-deletions-for-at-most-k-distinct-characters",
@@ -251,11 +257,6 @@
       "title": "Count Fertile Pyramids in a Land",
       "slug": "count-fertile-pyramids-in-a-land",
       "ts": 1797229639
-    },
-    {
-      "title": "Replace All Digits with Characters",
-      "slug": "replace-all-digits-with-characters",
-      "ts": 1797140700
     }
   ]
 }
