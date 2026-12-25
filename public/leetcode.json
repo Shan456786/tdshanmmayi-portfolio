@@ -4,19 +4,19 @@
   "profileUrl": "https://leetcode.com/u/ShanmayiShree/",
   "source": "leetcode.com/graphql (public, unofficial)",
   "origin": "sync",
-  "fetchedAt": "2026-12-24T06:30:55.240Z",
+  "fetchedAt": "2026-12-25T06:39:16.741Z",
   "lastAttempt": {
-    "at": "2026-12-24T06:30:55.240Z",
+    "at": "2026-12-25T06:39:16.741Z",
     "ok": true,
     "error": null
   },
-  "solved": 283,
+  "solved": 284,
   "easy": 83,
-  "medium": 150,
+  "medium": 151,
   "hard": 50,
-  "submissions": 345,
-  "activeDays": 159,
-  "maxStreak": 106,
+  "submissions": 346,
+  "activeDays": 160,
+  "maxStreak": 107,
   "badges": [
     {
       "name": "100 Days Badge 2026",
@@ -205,9 +205,15 @@
     1,
     1,
     1,
+    1,
     0
   ],
   "recent": [
+    {
+      "title": "Bulb Switcher",
+      "slug": "bulb-switcher",
+      "ts": 1798126628
+    },
     {
       "title": "Total Appeal of A String",
       "slug": "total-appeal-of-a-string",
@@ -252,11 +258,6 @@
       "title": "Find All Groups of Farmland",
       "slug": "find-all-groups-of-farmland",
       "ts": 1797348072
-    },
-    {
-      "title": "Count Fertile Pyramids in a Land",
-      "slug": "count-fertile-pyramids-in-a-land",
-      "ts": 1797229639
     }
   ]
 }
