@@ -4,19 +4,19 @@
   "profileUrl": "https://leetcode.com/u/ShanmayiShree/",
   "source": "leetcode.com/graphql (public, unofficial)",
   "origin": "sync",
-  "fetchedAt": "2026-12-25T06:39:16.741Z",
+  "fetchedAt": "2026-12-26T06:23:11.130Z",
   "lastAttempt": {
-    "at": "2026-12-25T06:39:16.741Z",
+    "at": "2026-12-26T06:23:11.130Z",
     "ok": true,
     "error": null
   },
-  "solved": 284,
+  "solved": 285,
   "easy": 83,
-  "medium": 151,
+  "medium": 152,
   "hard": 50,
-  "submissions": 346,
-  "activeDays": 160,
-  "maxStreak": 107,
+  "submissions": 347,
+  "activeDays": 161,
+  "maxStreak": 108,
   "badges": [
     {
       "name": "100 Days Badge 2026",
@@ -206,9 +206,15 @@
     1,
     1,
     1,
+    1,
     0
   ],
   "recent": [
+    {
+      "title": "Bulb Switcher II",
+      "slug": "bulb-switcher-ii",
+      "ts": 1798182924
+    },
     {
       "title": "Bulb Switcher",
       "slug": "bulb-switcher",
@@ -253,11 +259,6 @@
       "title": "Longest Non-Decreasing Subarray After Replacing at Most One Element",
       "slug": "longest-non-decreasing-subarray-after-replacing-at-most-one-element",
       "ts": 1797403069
-    },
-    {
-      "title": "Find All Groups of Farmland",
-      "slug": "find-all-groups-of-farmland",
-      "ts": 1797348072
     }
   ]
 }
