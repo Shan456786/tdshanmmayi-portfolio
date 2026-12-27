@@ -4,19 +4,19 @@
   "profileUrl": "https://leetcode.com/u/ShanmayiShree/",
   "source": "leetcode.com/graphql (public, unofficial)",
   "origin": "sync",
-  "fetchedAt": "2026-12-26T06:23:11.130Z",
+  "fetchedAt": "2026-12-27T06:12:47.472Z",
   "lastAttempt": {
-    "at": "2026-12-26T06:23:11.130Z",
+    "at": "2026-12-27T06:12:47.472Z",
     "ok": true,
     "error": null
   },
-  "solved": 285,
-  "easy": 83,
+  "solved": 286,
+  "easy": 84,
   "medium": 152,
   "hard": 50,
-  "submissions": 347,
-  "activeDays": 161,
-  "maxStreak": 108,
+  "submissions": 348,
+  "activeDays": 162,
+  "maxStreak": 109,
   "badges": [
     {
       "name": "100 Days Badge 2026",
@@ -207,9 +207,15 @@
     1,
     1,
     1,
+    1,
     0
   ],
   "recent": [
+    {
+      "title": "Toggle Light Bulbs",
+      "slug": "toggle-light-bulbs",
+      "ts": 1798270617
+    },
     {
       "title": "Bulb Switcher II",
       "slug": "bulb-switcher-ii",
@@ -254,11 +260,6 @@
       "title": "Longest Arithmetic Sequence After Changing At Most One Element",
       "slug": "longest-arithmetic-sequence-after-changing-at-most-one-element",
       "ts": 1797509793
-    },
-    {
-      "title": "Longest Non-Decreasing Subarray After Replacing at Most One Element",
-      "slug": "longest-non-decreasing-subarray-after-replacing-at-most-one-element",
-      "ts": 1797403069
     }
   ]
 }
