@@ -4,19 +4,19 @@
   "profileUrl": "https://leetcode.com/u/ShanmayiShree/",
   "source": "leetcode.com/graphql (public, unofficial)",
   "origin": "sync",
-  "fetchedAt": "2026-12-27T06:12:47.472Z",
+  "fetchedAt": "2026-12-28T07:08:02.349Z",
   "lastAttempt": {
-    "at": "2026-12-27T06:12:47.472Z",
+    "at": "2026-12-28T07:08:02.349Z",
     "ok": true,
     "error": null
   },
-  "solved": 286,
-  "easy": 84,
+  "solved": 287,
+  "easy": 85,
   "medium": 152,
   "hard": 50,
-  "submissions": 348,
-  "activeDays": 162,
-  "maxStreak": 109,
+  "submissions": 349,
+  "activeDays": 163,
+  "maxStreak": 110,
   "badges": [
     {
       "name": "100 Days Badge 2026",
@@ -208,9 +208,15 @@
     1,
     1,
     1,
+    1,
     0
   ],
   "recent": [
+    {
+      "title": "Traffic Signal Color",
+      "slug": "traffic-signal-color",
+      "ts": 1798390120
+    },
     {
       "title": "Toggle Light Bulbs",
       "slug": "toggle-light-bulbs",
@@ -255,11 +261,6 @@
       "title": "Minimum Cost to Divide Array Into Subarrays",
       "slug": "minimum-cost-to-divide-array-into-subarrays",
       "ts": 1797565294
-    },
-    {
-      "title": "Longest Arithmetic Sequence After Changing At Most One Element",
-      "slug": "longest-arithmetic-sequence-after-changing-at-most-one-element",
-      "ts": 1797509793
     }
   ]
 }
