@@ -4,19 +4,19 @@
   "profileUrl": "https://leetcode.com/u/ShanmayiShree/",
   "source": "leetcode.com/graphql (public, unofficial)",
   "origin": "sync",
-  "fetchedAt": "2026-12-28T07:08:02.349Z",
+  "fetchedAt": "2026-12-29T07:30:19.353Z",
   "lastAttempt": {
-    "at": "2026-12-28T07:08:02.349Z",
+    "at": "2026-12-29T07:30:19.353Z",
     "ok": true,
     "error": null
   },
-  "solved": 287,
+  "solved": 288,
   "easy": 85,
-  "medium": 152,
+  "medium": 153,
   "hard": 50,
-  "submissions": 349,
-  "activeDays": 163,
-  "maxStreak": 110,
+  "submissions": 352,
+  "activeDays": 164,
+  "maxStreak": 111,
   "badges": [
     {
       "name": "100 Days Badge 2026",
@@ -209,9 +209,15 @@
     1,
     1,
     1,
+    3,
     0
   ],
   "recent": [
+    {
+      "title": "Minimum Lights to Illuminate a Road",
+      "slug": "minimum-lights-to-illuminate-a-road",
+      "ts": 1798442002
+    },
     {
       "title": "Traffic Signal Color",
       "slug": "traffic-signal-color",
@@ -256,11 +262,6 @@
       "title": "Check If String Is a Prefix of Array",
       "slug": "check-if-string-is-a-prefix-of-array",
       "ts": 1797662728
-    },
-    {
-      "title": "Minimum Cost to Divide Array Into Subarrays",
-      "slug": "minimum-cost-to-divide-array-into-subarrays",
-      "ts": 1797565294
     }
   ]
 }
