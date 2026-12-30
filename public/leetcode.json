@@ -4,19 +4,19 @@
   "profileUrl": "https://leetcode.com/u/ShanmayiShree/",
   "source": "leetcode.com/graphql (public, unofficial)",
   "origin": "sync",
-  "fetchedAt": "2026-12-29T07:30:19.353Z",
+  "fetchedAt": "2026-12-30T06:56:57.686Z",
   "lastAttempt": {
-    "at": "2026-12-29T07:30:19.353Z",
+    "at": "2026-12-30T06:56:57.686Z",
     "ok": true,
     "error": null
   },
-  "solved": 288,
-  "easy": 85,
+  "solved": 290,
+  "easy": 86,
   "medium": 153,
-  "hard": 50,
-  "submissions": 352,
-  "activeDays": 164,
-  "maxStreak": 111,
+  "hard": 51,
+  "submissions": 354,
+  "activeDays": 166,
+  "maxStreak": 113,
   "badges": [
     {
       "name": "100 Days Badge 2026",
@@ -210,9 +210,20 @@
     1,
     1,
     3,
-    0
+    1,
+    1
   ],
   "recent": [
+    {
+      "title": "Kth Distinct String in an Array",
+      "slug": "kth-distinct-string-in-an-array",
+      "ts": 1798611004
+    },
+    {
+      "title": "Maximum Profit from Valid Topological Order in DAG",
+      "slug": "maximum-profit-from-valid-topological-order-in-dag",
+      "ts": 1798551745
+    },
     {
       "title": "Minimum Lights to Illuminate a Road",
       "slug": "minimum-lights-to-illuminate-a-road",
@@ -252,16 +263,6 @@
       "title": "Check if an Original String Exists Given Two Encoded Strings",
       "slug": "check-if-an-original-string-exists-given-two-encoded-strings",
       "ts": 1797828503
-    },
-    {
-      "title": "Sum of Subarray Ranges",
-      "slug": "sum-of-subarray-ranges",
-      "ts": 1797747712
-    },
-    {
-      "title": "Check If String Is a Prefix of Array",
-      "slug": "check-if-string-is-a-prefix-of-array",
-      "ts": 1797662728
     }
   ]
 }
