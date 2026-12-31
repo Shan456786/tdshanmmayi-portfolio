@@ -4,19 +4,19 @@
   "profileUrl": "https://leetcode.com/u/ShanmayiShree/",
   "source": "leetcode.com/graphql (public, unofficial)",
   "origin": "sync",
-  "fetchedAt": "2026-12-30T06:56:57.686Z",
+  "fetchedAt": "2026-12-31T06:59:32.648Z",
   "lastAttempt": {
-    "at": "2026-12-30T06:56:57.686Z",
+    "at": "2026-12-31T06:59:32.648Z",
     "ok": true,
     "error": null
   },
-  "solved": 290,
-  "easy": 86,
+  "solved": 291,
+  "easy": 87,
   "medium": 153,
   "hard": 51,
-  "submissions": 354,
-  "activeDays": 166,
-  "maxStreak": 113,
+  "submissions": 355,
+  "activeDays": 167,
+  "maxStreak": 114,
   "badges": [
     {
       "name": "100 Days Badge 2026",
@@ -25,6 +25,10 @@
     {
       "name": "50 Days Badge 2026",
       "date": "2026-11-05"
+    },
+    {
+      "name": "Dec LeetCoding Challenge",
+      "date": "2026-12-31"
     },
     {
       "name": "Nov LeetCoding Challenge",
@@ -211,9 +215,15 @@
     1,
     3,
     1,
+    1,
     1
   ],
   "recent": [
+    {
+      "title": "Find Center of Star Graph",
+      "slug": "find-center-of-star-graph",
+      "ts": 1798697064
+    },
     {
       "title": "Kth Distinct String in an Array",
       "slug": "kth-distinct-string-in-an-array",
@@ -258,11 +268,6 @@
       "title": "Minimum Deletions for At Most K Distinct Characters",
       "slug": "minimum-deletions-for-at-most-k-distinct-characters",
       "ts": 1797953454
-    },
-    {
-      "title": "Check if an Original String Exists Given Two Encoded Strings",
-      "slug": "check-if-an-original-string-exists-given-two-encoded-strings",
-      "ts": 1797828503
     }
   ]
 }
