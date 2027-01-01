@@ -4,19 +4,19 @@
   "profileUrl": "https://leetcode.com/u/ShanmayiShree/",
   "source": "leetcode.com/graphql (public, unofficial)",
   "origin": "sync",
-  "fetchedAt": "2026-12-31T06:59:32.648Z",
+  "fetchedAt": "2027-01-01T07:24:08.715Z",
   "lastAttempt": {
-    "at": "2026-12-31T06:59:32.648Z",
+    "at": "2027-01-01T07:24:08.715Z",
     "ok": true,
     "error": null
   },
-  "solved": 291,
-  "easy": 87,
+  "solved": 292,
+  "easy": 88,
   "medium": 153,
   "hard": 51,
-  "submissions": 355,
-  "activeDays": 167,
-  "maxStreak": 114,
+  "submissions": 356,
+  "activeDays": 168,
+  "maxStreak": 115,
   "badges": [
     {
       "name": "100 Days Badge 2026",
@@ -216,9 +216,15 @@
     3,
     1,
     1,
+    1,
     1
   ],
   "recent": [
+    {
+      "title": "First Bad Version",
+      "slug": "first-bad-version",
+      "ts": 1798778751
+    },
     {
       "title": "Find Center of Star Graph",
       "slug": "find-center-of-star-graph",
@@ -263,11 +269,6 @@
       "title": "Total Appeal of A String",
       "slug": "total-appeal-of-a-string",
       "ts": 1798044529
-    },
-    {
-      "title": "Minimum Deletions for At Most K Distinct Characters",
-      "slug": "minimum-deletions-for-at-most-k-distinct-characters",
-      "ts": 1797953454
     }
   ]
 }
